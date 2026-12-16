@@ -1,0 +1,16 @@
+# secrets: never in git
+.env
+.env.*
+!.env.example
+
+# local run data (databases, traces, reports)
+runs/
+
+# Python caches and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# the submission zip
+*.zip
